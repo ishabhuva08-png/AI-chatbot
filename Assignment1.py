@@ -1,1 +1,0 @@
-print(("isha bhuva" + "\n") * 10)

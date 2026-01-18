@@ -1,2 +1,0 @@
-MY dta contains personal and educatioal infrmation.
-I learning python now.
